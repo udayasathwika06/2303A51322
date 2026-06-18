@@ -1,0 +1,52 @@
+/* Custom Vanilla CSS styling overrides for premium notifications UI */
+
+body {
+  background-color: #f8fafc;
+  margin: 0;
+  padding: 0;
+  font-family: 'Outfit', 'Inter', sans-serif;
+  color: #0f172a;
+}
+
+/* Override the rigid width container of #root to support a fluid, modern layout */
+#root {
+  width: 100% !important;
+  max-width: 100% !important;
+  border-inline: none !important;
+  text-align: left !important;
+  min-height: 100vh;
+  margin: 0 !important;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Smooth entry fade-in animation for loading cards */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-card {
+  animation: fadeInUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom CSS helper utilities */
+.card-highlight {
+  border-left: 4px solid #3b82f6 !important;
+}
+
+.card-unread {
+  background: linear-gradient(135deg, #ffffff 0%, #f0f7ff 100%) !important;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #1e293b 0%, #3b82f6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
